@@ -1,0 +1,47 @@
+
+.main{
+    background-color: rgb(23, 164, 230);
+    height: 550px;
+    display: flex;
+   
+    
+}
+
+nav{
+   display: flex;
+   justify-self: end;
+   
+  
+ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    
+}
+.main{
+    
+}
+.hero-page{
+    width: 100vh;
+    height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 150px;
+
+}
+.tytle{
+    width: 200px;
+    height: 20px;
+    background-color: black;
+   
+}
+.abaut{
+    color: aliceblue;
+}
+.avatar{
+
+}
+.photo{
+    border-radius: 50%;
+}
